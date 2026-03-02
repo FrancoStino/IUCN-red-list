@@ -83,7 +83,7 @@ jobs:
           echo "MAIL_PASSWORD=null" >> .env
           echo "MAIL_ENCRYPTION=null" >> .env
           echo "MAIL_FROM_ADDRESS='hello@example.com'" >> .env
-          echo "MAIL_FROM_NAME='Zuora Workflow'" >> .env
+          echo "MAIL_FROM_NAME='IUCN Red List'" >> .env
 
           echo "AWS_ACCESS_KEY_ID=" >> .env
           echo "AWS_SECRET_ACCESS_KEY=" >> .env
@@ -99,7 +99,7 @@ jobs:
           echo "PUSHER_SCHEME=https" >> .env
           echo "PUSHER_APP_CLUSTER=mt1" >> .env
 
-          echo "VITE_APP_NAME='Zuora Workflow'" >> .env
+          echo "VITE_APP_NAME='IUCN Red List'" >> .env
           echo "VITE_PUSHER_APP_KEY=" >> .env
           echo "VITE_PUSHER_APP_CLUSTER=mt1" >> .env
 
