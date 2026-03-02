@@ -56,7 +56,7 @@ jobs:
           echo "LOG_DEPRECATIONS_CHANNEL=null" >> .env
           echo "LOG_LEVEL=debug" >> .env
 
-          echo "DB_CONNECTION=mysql" >> .env
+          echo "DB_CONNECTION=mariadb" >> .env
           echo "DB_HOST=${{ secrets.DB_HOST }}" >> .env
           echo "DB_PORT=${{ secrets.DB_PORT }}" >> .env
           echo "DB_DATABASE=${{ secrets.DB_DATABASE }}" >> .env
