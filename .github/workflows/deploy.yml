@@ -46,11 +46,11 @@ jobs:
 
       - name: Create .env file
         run: |
-          echo "APP_NAME='Zuora Workflow'" > .env
+          echo "APP_NAME='IUCN Red List'" > .env
           echo "APP_ENV=${{ github.event.inputs.app_env }}" >> .env
           echo "APP_KEY=${{ secrets.APP_KEY }}" >> .env
           echo "APP_DEBUG=${{ github.event.inputs.app_debug }}" >> .env
-          echo "APP_URL=https://zuora.workflows.davideladisa.it" >> .env
+          echo "APP_URL=https://iucn-red-list.davideladisa.it" >> .env
 
           echo "LOG_CHANNEL=stack" >> .env
           echo "LOG_DEPRECATIONS_CHANNEL=null" >> .env
@@ -113,7 +113,7 @@ jobs:
           username: ${{ secrets.SSH_USERNAME }}
           key: ${{ secrets.SSH_PRIVATE_KEY }}
           script: |
-            cd /home/${{ secrets.SSH_USERNAME }}/domains/zuora.workflows.davideladisa.it/public_html
+            cd /home/${{ secrets.SSH_USERNAME }}/domains/iucn-red-list.davideladisa.it/public_html
 
             # Remove old application files (keep storage and .env)
             echo "Cleaning old application files..."
@@ -127,7 +127,7 @@ jobs:
           username: ${{ secrets.SSH_USERNAME }}
           key: ${{ secrets.SSH_PRIVATE_KEY }}
           source: ".env,.htaccess,app,bootstrap,config,database,public,resources,routes,storage,artisan,composer.json,composer.lock,vendor"
-          target: "/home/${{ secrets.SSH_USERNAME }}/domains/zuora.workflows.davideladisa.it/public_html/"
+          target: "/home/${{ secrets.SSH_USERNAME }}/domains/iucn-red-list.davideladisa.it/public_html/"
           strip_components: 0
           overwrite: true
           rm: false
@@ -139,7 +139,7 @@ jobs:
           username: ${{ secrets.SSH_USERNAME }}
           key: ${{ secrets.SSH_PRIVATE_KEY }}
           script: |
-            cd /home/${{ secrets.SSH_USERNAME }}/domains/zuora.workflows.davideladisa.it/public_html
+            cd /home/${{ secrets.SSH_USERNAME }}/domains/iucn-red-list.davideladisa.it/public_html
 
             # Set correct permissions
             echo "Setting permissions..."
@@ -191,5 +191,5 @@ jobs:
             echo "If you need background processing, consider:"
             echo "1. Change QUEUE_CONNECTION=database in .env"
             echo "2. Set up a cron job:"
-            echo "   * * * * * cd /home/${{ secrets.SSH_USERNAME }}/domains/zuora.workflows.davideladisa.it/public_html && php artisan schedule:run >> /dev/null 2>&1"
+            echo "   * * * * * cd /home/${{ secrets.SSH_USERNAME }}/domains/iucn-red-list.davideladisa.it/public_html && php artisan schedule:run >> /dev/null 2>&1"
             echo "=========================================="
