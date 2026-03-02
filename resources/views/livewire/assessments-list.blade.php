@@ -121,6 +121,7 @@ $getCategoryColor = function ($category) {
             @if($viewMode === 'list')
                 {{-- List View --}}
                 <div class="bg-white shadow-sm ring-1 ring-gray-100 rounded-2xl overflow-hidden">
+                    <div class="overflow-x-auto">
                     <table class="min-w-full divide-y divide-gray-100">
                         <thead class="bg-gray-50/80">
                             <tr>
@@ -183,6 +184,7 @@ $getCategoryColor = function ($category) {
                             @endforeach
                         </tbody>
                     </table>
+                    </div>
                 </div>
             @else
                 {{-- Card View --}}
